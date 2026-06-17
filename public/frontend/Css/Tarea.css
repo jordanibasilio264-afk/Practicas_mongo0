@@ -1,0 +1,29 @@
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(195, 216, 216);
+    width: 58%;
+    height: 400px;
+    margin-left: 20%;
+    margin-top: 10%;
+}
+
+button{
+    margin-top: 10px;
+    width: 100px;
+    color: white;
+    background-color: rgb(65, 110, 224);
+    border: 0px;
+    height: 30px;
+    border-radius: 20px;
+}
+
+input,select{
+    width: 30%;
+}
+
+label{
+    font-size: 1.3em;
+}
